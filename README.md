@@ -28,5 +28,4 @@ node scripts/serve-out.mjs   # serve ./out under /gitFolio
 ```
 
 ## License
-
 MIT
